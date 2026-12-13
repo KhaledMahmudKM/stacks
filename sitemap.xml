@@ -2,87 +2,152 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://khaledmahmudkm.github.io/stacks/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/DataAnalysis/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/cryptologybook/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/ConciseAnsible/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/pentesthandson/</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/ConcisePentesting/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/ansiblehandson/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/ConciseMetasploit/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/conciseswe/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/conciseapi/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/concisempls/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/concisek8s/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/datacenterfabric/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/dockerbook/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/containerlabbook/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/CryptoHashBook/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/githubusage/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/LinuxToDos/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://khaledmahmudkm.github.io/ConciseMLBook/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/ConciseMetasploit/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/DataAnalysis/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/ConcisePentesting/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/ConciseAnsible/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://khaledmahmudkm.github.io/LinuxCommands/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/Matlab-AppList/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/juniperusage/</loc>
+    <lastmod>2025-11-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/RadiusServer/</loc>
-    <lastmod>2026-06-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://khaledmahmudkm.github.io/CommMath/</loc>
-    <lastmod>2026-06-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://khaledmahmudkm.github.io/CommGraph/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/juniperusage/</loc>
+    <lastmod>2025-11-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://khaledmahmudkm.github.io/CryptoHashes/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-06-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/LinuxHelp/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/magicsquare/</loc>
+    <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/802.11MAC/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/matlabapplist/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/DijkstraSPF/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/radiusserver/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/JuniperUsage/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/commmath/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://khaledmahmudkm.github.io/MagicSquare/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://khaledmahmudkm.github.io/commgraph/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/802dot11mac/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khaledmahmudkm.github.io/dijkstraspf/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

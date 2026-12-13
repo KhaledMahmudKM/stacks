@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "updated": "December 12, 2026",
+    "author": "Khaled Mahmud",
+    "tagline": "A working library of short technical books and interactive utilities spanning data, networking, security, and Linux."
+  },
+  "groups": [
+    {
+      "cat": "Concise Books",
+      "items": [
+        {
+          "t": "Cryptology",
+          "d": "A concise, hands-on book on cryptology with live in-browser calculators and Python code.",
+          "u": "https://khaledmahmudkm.github.io/cryptologybook/",
+          "s": "cryptologybook"
+        },
+        {
+          "t": "Penetration Testing, Hands-on Edition",
+          "d": "A hands-on, diagram-rich guide to ethical penetration testing.",
+          "u": "https://khaledmahmudkm.github.io/pentesthandson/",
+          "s": "pentesthandson"
+        },
+        {
+          "t": "Ansible, Hands-on Edition",
+          "d": "A concise, diagram-rich hands-on guide to Ansible- inventories, playbooks, variables, templates, handlers- all tested on DockerLab.,",
+          "u": "https://khaledmahmudkm.github.io/ansiblehandson/",
+          "s": "ansiblehandson"
+        },
+        {
+          "t": "Software Engineering",
+          "d": "A concise, diagram-rich guide to software engineering.",
+          "u": "https://khaledmahmudkm.github.io/conciseswe/",
+          "s": "conciseswe"
+        },
+        {
+          "t": "APIs",
+          "d": "A concise, diagram-rich guide to web APIs.",
+          "u": "https://khaledmahmudkm.github.io/conciseapi/",
+          "s": "conciseapi"
+        },
+        {
+          "t": "MPLS",
+          "d": "A concise, diagram-rich guide to MPLS.",
+          "u": "https://khaledmahmudkm.github.io/concisempls/",
+          "s": "concisempls"
+        },
+        {
+          "t": "Kubernetes",
+          "d": "A concise, diagram-rich guide to Kubernetes for readers who know Docker, with deep coverage of cluster networking.",
+          "u": "https://khaledmahmudkm.github.io/concisek8s/",
+          "s": "concisek8s"
+        },
+        {
+          "t": "Data Center Fabric",
+          "d": "A concise, diagram-rich guide to spine-leaf fabrics, VXLAN, and EVPN for network engineering students.",
+          "u": "https://khaledmahmudkm.github.io/datacenterfabric/",
+          "s": "datacenterfabric"
+        },
+        {
+          "t": "Docker",
+          "d": "A practical, hands-on guide to Docker (containers, images, Dockerfiles, volumes, networking, and Compose) with diagrams throughout.",
+          "u": "https://khaledmahmudkm.github.io/dockerbook/",
+          "s": "dockerbook"
+        },
+        {
+          "t": "ContainerLab",
+          "d": "A practical, hands-on guide to building network labs with ContainerLab, using FRR and Linux.",
+          "u": "https://khaledmahmudkm.github.io/containerlabbook/",
+          "s": "containerlabbook"
+        },
+        {
+          "t": "Cryptographic Hashes",
+          "d": "A concise, hands-on book on cryptographic hashes with live in-browser calculators.",
+          "u": "https://khaledmahmudkm.github.io/CryptoHashBook/",
+          "s": "CryptoHashBook"
+        },
+        {
+          "t": "Github Usage",
+          "d": "A concise guide to Github Usage",
+          "u": "https://khaledmahmudkm.github.io/githubusage/",
+          "s": "githubusage"
+        },
+        {
+          "t": "Concise Linux ToDos",
+          "d": "A concise practical guide to Linux Tasks.",
+          "u": "https://khaledmahmudkm.github.io/LinuxToDos/",
+          "s": "LinuxToDos"
+        },
+        {
+          "t": "Concise Machine Learning Book",
+          "d": "A concise Introduction to Machine Learning.",
+          "u": "https://khaledmahmudkm.github.io/ConciseMLBook/",
+          "s": "ConciseMLBook"
+        },
+        {
+          "t": "Metasploit",
+          "d": "A concise practical guide to Metasploit.",
+          "u": "https://khaledmahmudkm.github.io/ConciseMetasploit/",
+          "s": "ConciseMetasploit"
+        },
+        {
+          "t": "Data Analysis",
+          "d": "A concise practical guide to Data Analysis.",
+          "u": "https://khaledmahmudkm.github.io/DataAnalysis/",
+          "s": "DataAnalysis"
+        },
+        {
+          "t": "Penetration Testing",
+          "d": "A concise practical guide to Penetration Testing.",
+          "u": "https://khaledmahmudkm.github.io/ConcisePentesting/",
+          "s": "ConcisePentesting"
+        },
+        {
+          "t": "Ansible",
+          "d": "A concise practical guide to Ansible automation.",
+          "u": "https://khaledmahmudkm.github.io/ConciseAnsible/",
+          "s": "ConciseAnsible"
+        },
+        {
+          "t": "Concise Linux Commands",
+          "d": "A concise practical guide to Linux Commands.",
+          "u": "https://khaledmahmudkm.github.io/LinuxCommands/",
+          "s": "LinuxCommands"
+        },
+        {
+          "t": "Juniper Command Usage",
+          "d": "Juniper command usage guide.",
+          "u": "https://khaledmahmudkm.github.io/juniperusage/",
+          "s": "juniperusage"
+        }
+      ]
+    },
+    {
+      "cat": "Tools & Misc",
+      "items": [
+        {
+          "t": "Crypto Hashes",
+          "d": "Cryptographic hash calculations, online.",
+          "u": "https://khaledmahmudkm.github.io/CryptoHashes/",
+          "s": "cryptohashes"
+        },
+        {
+          "t": "Magic Square",
+          "d": "Create and solve a magic square of any size.",
+          "u": "https://khaledmahmudkm.github.io/magicsquare/",
+          "s": "magicsquare"
+        },
+        {
+          "t": "Matlab AppList",
+          "d": "Matlab applications for viewing and analysing signals in time and frequency domain.",
+          "u": "https://khaledmahmudkm.github.io/matlabapplist/",
+          "s": "matlabapplist"
+        },
+        {
+          "t": "Radius Server",
+          "d": "Installing and testing a FreeRADIUS server.",
+          "u": "https://khaledmahmudkm.github.io/radiusserver/",
+          "s": "radiusserver"
+        },
+        {
+          "t": "CommMath",
+          "d": "A list of exercises related to communication mathematics.",
+          "u": "https://khaledmahmudkm.github.io/commmath/",
+          "s": "commmath"
+        },
+        {
+          "t": "CommGraph",
+          "d": "Graphs of communication signals created in Desmos.",
+          "u": "https://khaledmahmudkm.github.io/commgraph/",
+          "s": "commgraph"
+        },
+        {
+          "t": "802.11 MAC",
+          "d": "IEEE 802.11 MAC procedures and frames.",
+          "u": "https://khaledmahmudkm.github.io/802dot11mac/",
+          "s": "802dot11mac"
+        },
+        {
+          "t": "Dijkstra's SPF",
+          "d": "Visualize Dijkstra's shortest path first algorithm.",
+          "u": "https://khaledmahmudkm.github.io/dijkstraspf/",
+          "s": "dijkstraspf"
+        }
+      ]
+    }
+  ]
+}
