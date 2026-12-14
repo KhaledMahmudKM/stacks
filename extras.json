@@ -1,16 +1,5 @@
 [
   {
-    "cat": "Concise Books",
-    "items": [
-      {
-        "t": "Juniper Command Usage",
-        "d": "Juniper command usage guide.",
-        "u": "https://khaledmahmudkm.github.io/juniperusage/",
-        "s": "juniperusage"
-      }
-    ]
-  },
-  {
     "cat": "Tools & Misc",
     "items": [
       {

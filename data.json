@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "December 12, 2026",
     "author": "Khaled Mahmud",
-    "tagline": "A working library of short technical books and interactive utilities spanning data, networking, security, and Linux."
+    "tagline": "",
+    "updated": "December 14, 2026"
   },
   "groups": [
     {
@@ -71,8 +71,8 @@
         {
           "t": "Cryptographic Hashes",
           "d": "A concise, hands-on book on cryptographic hashes with live in-browser calculators.",
-          "u": "https://khaledmahmudkm.github.io/CryptoHashBook/",
-          "s": "CryptoHashBook"
+          "u": "https://khaledmahmudkm.github.io/cryptohashbook/",
+          "s": "cryptohashbook"
         },
         {
           "t": "Github Usage",
@@ -83,54 +83,48 @@
         {
           "t": "Concise Linux ToDos",
           "d": "A concise practical guide to Linux Tasks.",
-          "u": "https://khaledmahmudkm.github.io/LinuxToDos/",
-          "s": "LinuxToDos"
+          "u": "https://khaledmahmudkm.github.io/linuxtodos/",
+          "s": "linuxtodos"
         },
         {
           "t": "Concise Machine Learning Book",
           "d": "A concise introduction to machine learning.",
-          "u": "https://khaledmahmudkm.github.io/ConciseMLBook/",
-          "s": "ConciseMLBook"
+          "u": "https://khaledmahmudkm.github.io/concisemlbook/",
+          "s": "concisemlbook"
         },
         {
           "t": "Metasploit",
           "d": "A concise practical guide to Metasploit.",
-          "u": "https://khaledmahmudkm.github.io/ConciseMetasploit/",
-          "s": "ConciseMetasploit"
+          "u": "https://khaledmahmudkm.github.io/concisemetasploit/",
+          "s": "concisemetasploit"
         },
         {
           "t": "Data Analysis",
           "d": "A concise practical guide to Data Analysis.",
-          "u": "https://khaledmahmudkm.github.io/DataAnalysis/",
-          "s": "DataAnalysis"
+          "u": "https://khaledmahmudkm.github.io/dataanalysis/",
+          "s": "dataanalysis"
         },
         {
           "t": "Penetration Testing",
           "d": "A concise practical guide to Penetration Testing.",
-          "u": "https://khaledmahmudkm.github.io/ConcisePentesting/",
-          "s": "ConcisePentesting"
+          "u": "https://khaledmahmudkm.github.io/concisepentesting/",
+          "s": "concisepentesting"
         },
         {
           "t": "Ansible",
           "d": "A concise practical guide to Ansible automation.",
-          "u": "https://khaledmahmudkm.github.io/ConciseAnsible/",
-          "s": "ConciseAnsible"
+          "u": "https://khaledmahmudkm.github.io/conciseansible/",
+          "s": "conciseansible"
         },
         {
           "t": "Concise Linux Commands",
           "d": "A concise practical guide to Linux Commands.",
-          "u": "https://khaledmahmudkm.github.io/LinuxCommands/",
-          "s": "LinuxCommands"
+          "u": "https://khaledmahmudkm.github.io/linuxcommands/",
+          "s": "linuxcommands"
         },
         {
           "t": "Juniper Command Usage",
           "d": "A concise guide to Juniper Junos command-line usage.",
-          "u": "https://khaledmahmudkm.github.io/juniperusage/",
-          "s": "juniperusage"
-        },
-        {
-          "t": "Juniper Command Usage",
-          "d": "Juniper command usage guide.",
           "u": "https://khaledmahmudkm.github.io/juniperusage/",
           "s": "juniperusage"
         }
@@ -142,7 +136,7 @@
         {
           "t": "Crypto Hashes",
           "d": "Cryptographic hash calculations, online.",
-          "u": "https://khaledmahmudkm.github.io/CryptoHashes/",
+          "u": "https://khaledmahmudkm.github.io/cryptohashes/",
           "s": "cryptohashes"
         },
         {
